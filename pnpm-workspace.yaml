@@ -115,7 +115,7 @@ catalog:
   dayjs: ^1.11.23
   defu: ^6.1.7
   depcheck: ^1.4.7
-  dompurify: ^3.4.17
+  dompurify: ^3.5.0
   dotenv: ^17.4.2
   es-toolkit: ^1.53.2
   eslint: ^10.14.0
